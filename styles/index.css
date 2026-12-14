@@ -1,0 +1,11 @@
+@font-face {
+  font-family: "Bergamasco";
+  src: url("./fonts/Bergamasco Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Passions";
+  src: url("./fonts/PassionsConflictRUS-Regular.otf") format("opentype");
+}
